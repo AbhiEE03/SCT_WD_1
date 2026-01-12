@@ -1,0 +1,109 @@
+/* General Reset */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+	height: 200vh; /* Making the page tall so you can scroll */
+	background-color: #f4f4f4;
+}
+
+/* Navigation Bar Styling */
+nav {
+	position: fixed; /* Keeps the menu at the top */
+	top: 0;
+	left: 0;
+	width: 100%;
+	padding: 20px 0;
+	transition: all 0.4s ease; /* Smooth transition for color change */
+	z-index: 1000; /* Ensures it stays on top of other content */
+	background-color: transparent; /* Start transparent */
+}
+
+/* The 'scrolled' class will be added by JavaScript later */
+nav.scrolled {
+	background-color: #1a252f; /* Dark Navy Blue */
+	padding: 15px 0; /* Shrink slightly on scroll */
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.container {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 20px;
+}
+
+/* Logo Styling */
+.logo {
+	font-size: 1.5rem;
+	font-weight: bold;
+	color: #fff; /* White text */
+	text-transform: uppercase;
+	letter-spacing: 2px;
+}
+
+/* Menu Links Styling */
+.nav-links {
+	list-style: none;
+	display: flex;
+}
+
+.nav-links li {
+	margin-left: 30px;
+}
+
+.nav-links a {
+	text-decoration: none;
+	color: #fff;
+	font-weight: 500;
+	font-size: 1.1rem;
+	position: relative;
+	transition: color 0.3s;
+}
+
+/* HOVER EFFECT: Change color and add an underline */
+.nav-links a:hover {
+	color: #3498db; /* Bright Blue on hover */
+}
+
+/* Underline animation */
+.nav-links a::after {
+	content: "";
+	position: absolute;
+	width: 0;
+	height: 2px;
+	bottom: -5px;
+	left: 0;
+	background-color: #3498db;
+	transition: width 0.3s;
+}
+
+.nav-links a:hover::after {
+	width: 100%;
+}
+
+/* Dummy Content Styling */
+.hero {
+	height: 100vh;
+	background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+		url("https://source.unsplash.com/random/1600x900/?technology");
+	background-size: cover;
+	background-position: center;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	color: white;
+	text-align: center;
+}
+
+.content-section {
+	padding: 50px 20px;
+	text-align: center;
+}
